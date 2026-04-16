@@ -41,7 +41,7 @@ app.patch("/api/games/:id", (req, res) => {
   if (index === -1) {
     return res.status(404).json({ message: "Game not found" });
   }
-  console.log(data);
+
   games[index] = { ...games[index], ...data };
   return res.json({ message: "Game updated successfully" });
 });
